@@ -71,11 +71,9 @@ async function handleSearch() {
 async function fetchWeatherData(city) {
     // build the URL for the API request
     const url = `${API_URL}?q=${encodeURIComponent(city)}&appid=${API_KEY}&units=metric`;
-    // Log the URL without exposing the full API key (for debugging)
-    console.log("Making API request to:", API_URL);
+    // console log the city and the url for debugging
     console.log("City:", city);
-    console.log("API Key length:", API_KEY.length);
-    console.log("GET request url:", url);
+    console.log("GET api request url:", url);
     console.log("Olenka is having fun with this project!");
 
     let response; // response from the API
